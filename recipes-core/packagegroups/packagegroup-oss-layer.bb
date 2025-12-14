@@ -258,6 +258,7 @@ RDEPENDS:${PN} += "\
      crun \
      ctemplate \
      dnsmasq \
+     bind \
      dosfstools \
      essos \
      fcgi \
