@@ -235,6 +235,8 @@ RDEPENDS:${PN} += "\
      yajl \
      zstd \
      yaml-cpp \
+     libnetfilter-log \
+     libnfnetlink \
 "
 
 # meta-rust components
